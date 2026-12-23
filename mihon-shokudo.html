@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>飲食店の見本LP</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="description" content="架空の食堂「こみち食堂」を題材にした、スマホで見やすい短い1ページの見本。営業時間、地図と駐車場、おしながき、店主あいさつ、電話ボタンだけをまとめた、地域の飲食店向けホームページ制作の見本です。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700;800&family=Zen+Maru+Gothic:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#F4EDE2;--ink:#2B2623;--sub:#5A4F47;--red:#B84434;--wood:#5C4332;--mus:#C99A3B;--line:#D8CBB6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.9 "Zen Maru Gothic",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Shippori Mincho",serif;font-weight:800;line-height:1.4;margin:0}
+p{margin:0}
+a{color:inherit}
+.note{background:var(--wood);color:#F4EDE2;font-size:12px;padding:6px 16px;text-align:center}
+.wrap{max-width:720px;margin:0 auto;padding-inline:max(6vw,18px);text-align:center}
+.hero{position:relative;max-width:720px;margin:0 auto}
+.hero img{display:block;width:100%;height:auto;max-height:86vh;object-fit:cover;object-position:50% 30%}
+.hero h1{position:absolute;top:6%;right:7%;writing-mode:vertical-rl;font-size:clamp(34px,9vw,60px);letter-spacing:.18em;color:#fff;background:var(--red);padding:22px 12px;line-height:1.2;box-shadow:4px 4px 0 var(--ink)}
+.hero h1 small{display:block;font-size:.32em;letter-spacing:.3em;margin-top:14px;font-family:"Zen Maru Gothic";font-weight:700}
+.hero figcaption{position:absolute;left:10px;bottom:10px;background:#2B2623cc;color:#fff;font-size:11px;padding:3px 8px;border-radius:3px}
+section{padding-block:clamp(48px,8vw,80px)}
+h2{font-size:clamp(24px,5vw,30px);letter-spacing:.16em}
+.kicker{display:block;font-size:13px;letter-spacing:.3em;color:var(--red);font-weight:700;margin-bottom:6px}
+.rule{width:56px;height:3px;background:var(--red);margin:18px auto 26px;border:0}
+.lead{font-family:"Shippori Mincho";font-size:clamp(22px,5vw,28px);font-weight:700;letter-spacing:.08em;line-height:1.7}
+.greet .face{width:96px;aspect-ratio:1;margin:28px auto 14px;border-radius:50%;border:1.5px dashed var(--wood);display:grid;place-items:center;font-size:12px;color:var(--sub)}
+.ph{color:var(--sub);font-size:15px;text-align:left;max-width:30em;margin:0 auto}
+.greet h3{font-size:17px;margin-bottom:10px}
+.board{background:var(--wood);color:#F4EDE2;padding-block:clamp(48px,8vw,80px)}
+.board h2{color:#F4EDE2}
+.board .kicker{color:var(--mus)}
+.board .rule{background:var(--mus)}
+.tags{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}
+.tag{display:flex;flex-direction:column;align-items:center;gap:12px}
+.fuda{background:#EFE2CC;color:var(--ink);width:100%;max-width:120px;min-height:250px;padding:22px 8px 14px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:10px;border-radius:2px;box-shadow:inset 0 0 0 1px #C8B496,3px 3px 0 #2B2623}
+.fuda::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--wood);margin-top:-10px}
+.fuda h3{writing-mode:vertical-rl;font-size:20px;letter-spacing:.12em;flex:1}
+.fuda .yen{font-family:"Shippori Mincho";font-weight:800;color:var(--red);font-size:16px}
+.tag p{font-size:13px;line-height:1.7;color:#EADBC4;text-align:left}
+.board .small{color:#EADBC4}
+.small{font-size:13px;color:var(--sub);margin-top:22px}
+.hours{border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);padding:22px 0;display:grid;gap:10px}
+.hours div{display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
+.hours b{font-family:"Shippori Mincho";font-size:20px}
+.hours .lab{display:inline-block;background:var(--ink);color:var(--bg);font-size:13px;padding:0 10px;border-radius:2px;align-self:center}
+.closed{margin-top:14px;font-weight:700;color:var(--red)}
+.map{aspect-ratio:4/3;max-width:560px;margin:0 auto;border:1.5px solid var(--wood);display:grid;place-items:center;color:var(--sub);font-size:14px;padding:16px;background:#FBF6EE}
+.addr{margin-top:22px;display:grid;gap:4px}
+.addr .mark{margin-top:10px;font-family:"Shippori Mincho";font-weight:700;font-size:18px}
+.call{background:#EDE2D0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:60px;width:min(100%,420px);padding:0 24px;border-radius:12px;background:var(--red);color:#fff;font-weight:700;font-size:19px;text-decoration:none;box-shadow:3px 3px 0 var(--ink)}
+.btn:focus-visible{outline:3px solid var(--wood);outline-offset:4px}
+.call p{margin-bottom:18px}
+details{border-bottom:1px solid var(--line);text-align:left}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{cursor:pointer;padding:16px 0;font-weight:700;min-height:44px}
+details p{padding:0 0 16px;color:var(--sub)}
+footer{padding:26px max(6vw,18px);font-size:12px;color:var(--sub);text-align:center}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:8px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;max-width:90vw;text-align:center}
+.toast.on{opacity:1}
+@media(max-width:400px){.tags{gap:8px}.fuda{min-height:220px}.fuda h3{font-size:18px}}
+@media(prefers-reduced-motion:reduce){.toast{transition:none}}
+</style>
+</head>
+<body>
+<div class="note">ちくほうWeb工房の制作見本です。<a href="./#samples">工房のサイトへ戻る</a><br>店名・住所・電話番号・料金はすべて架空です。</div>
+
+<figure class="hero" style="margin:0 auto">
+ <img src="mihon-shokudo.webp" width="896" height="1200" alt="赤いのれんがかかった木造の食堂の入口と、足もとのランプを描いた水彩画">
+ <h1>こみち食堂<small>飯塚市〇〇</small></h1>
+ <figcaption>イメージ画です。実際のページではお店の写真が入ります</figcaption>
+</figure>
+
+<section class="greet"><div class="wrap">
+ <p class="lead">昼は定食、<br>夜は一品。</p>
+ <hr class="rule">
+ <p>赤いのれんの小さな食堂です。お昼はお盆にのった定食を、夜はお酒に合う一品をお出ししています。</p>
+ <div class="face">店主の<br>写真</div>
+ <h3>店主　〇〇 〇〇</h3>
+ <p class="ph">ここには、店主にお話を伺ってまとめた、ひとことが入ります。お店を始めたきっかけや、料理で大切にしていることなどです。</p>
+</div></section>
+
+<section class="board"><div class="wrap">
+ <span class="kicker">MENU</span>
+ <h2>おしながき</h2>
+ <hr class="rule">
+ <ul class="tags">
+  <li class="tag"><div class="fuda"><h3>日替わり定食</h3><span class="yen">八百円</span></div><p>主菜と小鉢2品、ご飯、みそ汁。ご飯のおかわりは無料です。</p></li>
+  <li class="tag"><div class="fuda"><h3>チキン南蛮定食</h3><span class="yen">九百円</span></div><p>甘酢とタルタルソースで。いちばん多く出る一品です。</p></li>
+  <li class="tag"><div class="fuda"><h3>ちゃんぽん</h3><span class="yen">七百五十円</span></div><p>野菜たっぷり。夜は小盛りもできます。</p></li>
+ </ul>
+ <p class="small">ほかにも日替わりの定食があります。料金は税込です（見本のため架空です）。</p>
+</div></section>
+
+<section><div class="wrap">
+ <span class="kicker">HOURS</span>
+ <h2>営業時間</h2>
+ <hr class="rule">
+ <div class="hours">
+  <div><span class="lab">昼</span><b>11:00〜14:00</b></div>
+  <div><span class="lab">夜</span><b>17:30〜21:00</b></div>
+ </div>
+ <p class="closed">木曜定休　／　日曜・祝日は昼のみ</p>
+ <p class="small">ご飯がなくなり次第、早めに閉めることがあります。臨時のお休みは、このページでお知らせします。</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+ <span class="kicker">ACCESS</span>
+ <h2>場所と駐車場</h2>
+ <hr class="rule">
+ <div class="map">ここにGoogleマップを埋め込みます<br>（見本のため地図は表示していません）</div>
+ <div class="addr">
+  <p>福岡県飯塚市〇〇（架空）</p>
+  <p>駐車場：お店の横に8台</p>
+  <p class="mark">〇〇の交差点から1本入った、<br>赤いのれんが目印です。</p>
+ </div>
+</div></section>
+
+<section class="call"><div class="wrap">
+ <p>お席のご予約・お持ち帰りは、お電話で。</p>
+ <a class="btn" href="tel:0948000000" data-demo><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>0948-00-0000</a>
+</div></section>
+
+<section><div class="wrap">
+ <span class="kicker">Q&amp;A</span>
+ <h2>はじめての方へ</h2>
+ <hr class="rule">
+ <details><summary>予約はできますか？</summary><p>夜は電話でご予約いただけます。昼は予約なしで、来た順にご案内しています。</p></details>
+ <details><summary>子ども連れでも入れますか？</summary><p>座敷がありますので、小さなお子さま連れでもどうぞ。</p></details>
+ <details><summary>持ち帰りはできますか？</summary><p>お弁当にできるメニューがあります。お電話でご注文ください。</p></details>
+</div></section>
+
+<footer>こみち食堂（架空）｜このページはちくほうWeb工房が作った見本です。実在のお店とは関係ありません。</footer>
+<div class="toast" id="toast" role="status"></div>
+<script>
+{const t=document.getElementById('toast');let tm;
+document.querySelectorAll('[data-demo]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();t.textContent='見本のため電話はつながりません。実際のページではお店の電話につながります。';t.classList.add('on');clearTimeout(tm);tm=setTimeout(()=>t.classList.remove('on'),2600)}));}
+</script>
+</body>
+</html>
